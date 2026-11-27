@@ -12,4 +12,8 @@ target_compile_features(client PRIVATE cxx_std_17)
 
 if(WIN32)
     target_link_libraries(client PRIVATE ws2_32)
+else()
+    set(THREADS_PREFER_PTHREAD_FLAG ON)
+    find_package(Threads REQUIRED)
+    target_link_libraries(client PRIVATE Threads::Threads)
 endif()
