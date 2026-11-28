@@ -1,0 +1,1 @@
+Minimal example: client connects to a local server, sends a GET /hi request, receives the response, and closes the connection.

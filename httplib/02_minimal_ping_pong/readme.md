@@ -1,0 +1,1 @@
+Minimal example: client connects to a local server, sends a GET /ping requests in a cycle, prints the responses.
