@@ -26,8 +26,7 @@ int main(int argc, const char* argv[]) {
             std::string str = req.get_param_value("number");
             auto number = parser::parseNumber<ClientPingNumber>(str);
             if (number) {
-                ClientPingNumber n = number.value()++;
-                res.set_content("pong=" + std::to_string(n), "text/plain");
+                res.set_content("pong=" + std::to_string(number.value()), "text/plain");
             }
         }
 
