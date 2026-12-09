@@ -1,6 +1,6 @@
 QT += quick
 
-CONFIG += c++17 console
+CONFIG += c++17
 
 HEADERS += ./src/calculator_react.h \
         ./src/history_logger.h \
